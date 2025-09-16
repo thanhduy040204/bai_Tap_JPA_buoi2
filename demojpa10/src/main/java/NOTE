@@ -1,0 +1,6 @@
+│
+├── controller     ← Nơi viết API (REST Controller)
+├── service        ← Nơi xử lý business logic (CRUD, validate…)
+├── repository     ← Nơi giao tiếp DB (extends JpaRepository)
+├── entity         ← Nơi khai báo model (Student, Product…)
+└── dto (tuỳ chọn) ← Nơi khai báo Data Transfer Object
